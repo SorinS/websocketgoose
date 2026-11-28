@@ -36,11 +36,11 @@ namespace websocket;
 
 import std;
 import base64;
-import net from "SorinS/netgoose@v0.9.4";
-import bignum from "SorinS/bigmongoose@v0.9.4";
-import compress from "SorinS/compressgoose@v0.9.4";
-import tls from "SorinS/tlsgoose@v0.9.4";
-import http from "SorinS/httpgoose@v0.9.4";
+import net from "SorinS/netgoose@v0.9.5";
+import bignum from "SorinS/bigmongoose@v0.9.5";
+import compress from "SorinS/compressgoose@v0.9.5";
+import tls from "SorinS/tlsgoose@v0.9.5";
+import http from "SorinS/httpgoose@v0.9.5";
 import bignum.sha1;
 
 // --- Errors -------------------------------------------------------------------

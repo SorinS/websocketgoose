@@ -11,16 +11,16 @@ is checked as UTF-8 as it arrives. Six modules in namespace `websocket`,
 and two tools, `goose-wscat` and `goose-wsecho`.
 
 ```goose
-import websocket from "SorinS/websocketgoose@v0.9.4";
-import entropy from "SorinS/entropygoose@v0.9.4";   // websocket needs it; the root declares it
-import net from "SorinS/netgoose@v0.9.4";
-import bignum from "SorinS/bigmongoose@v0.9.4";
-import asn1 from "SorinS/asn1goose@v0.9.4";
-import compress from "SorinS/compressgoose@v0.9.4";
-import x509 from "SorinS/x509goose@v0.9.4";
-import tls from "SorinS/tlsgoose@v0.9.4";
-import ntlm from "SorinS/ntlmgoose@v0.9.4";
-import http from "SorinS/httpgoose@v0.9.4";
+import websocket from "SorinS/websocketgoose@v0.9.5";
+import entropy from "SorinS/entropygoose@v0.9.5";   // websocket needs it; the root declares it
+import net from "SorinS/netgoose@v0.9.5";
+import bignum from "SorinS/bigmongoose@v0.9.5";
+import asn1 from "SorinS/asn1goose@v0.9.5";
+import compress from "SorinS/compressgoose@v0.9.5";
+import x509 from "SorinS/x509goose@v0.9.5";
+import tls from "SorinS/tlsgoose@v0.9.5";
+import ntlm from "SorinS/ntlmgoose@v0.9.5";
+import http from "SorinS/httpgoose@v0.9.5";
 import websocket.deflate;
 import websocket.handshake;
 import websocket.conn;
